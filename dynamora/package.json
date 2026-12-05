@@ -1,0 +1,2 @@
+{"name":"dynamora","version":"1.0.0","description":"Dynamora: a 2D physics-mechanics game powered by Incog","private":true,
+"scripts":{"start":"npx --yes serve . -l 5174","check":"node --check game.js && node --check levels.js && node --check sw.js && node --check pwa.js"},"license":"UNLICENSED"}

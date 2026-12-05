@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0a0f24"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/icon-192.png"><link rel="icon" href="icons/icon-192.png">
+<title>Dynamora</title><link rel="stylesheet" href="style.css"></head>
+<body><div id="app">
+<canvas id="c" width="800" height="450"></canvas>
+<div id="panel" class="hide">
+ <div id="ask"></div>
+ <div class="row"><input id="ans" type="number" step="any" inputmode="decimal" placeholder="?"><span id="unit"></span><button id="sub">Submit</button><button id="hint" class="link">Hint</button></div>
+ <div id="msg"></div>
+ 
+</div>
+
+<button id="fs" aria-label="Fullscreen">⛶</button><button id="pb" class="hide" aria-label="Pause">⏸</button>
+<div id="hud" class="hide"><b id="hl"></b><span id="hv"></span><span id="hp"></span><span id="hc"></span></div>
+<div id="touch" class="hide"><div><button id="bl">&#9664;</button><button id="br">&#9654;</button></div><div><button id="bf">Fire</button><button id="bj">Jump</button></div></div>
+<div id="title" class="screen"><h1>DYNAMORA</h1><p>powered by <b>Incog</b></p><div id="grid"></div><div class="row"><button id="shopb">Shop</button><button id="stg">Settings</button><button id="slb">Solutions</button><button id="how">How to play</button></div></div>
+<div id="pm" class="screen hide"><h2 id="pt">Paused</h2><div id="pbtns"><button id="rs">Resume</button><button id="rl">Back to checkpoint</button><button id="rl2">Restart from Mission 1</button><button id="sh2">Shop</button><button id="sf">Sound effects: On</button><button id="mu">Music: On</button><button id="sl2">Solutions</button><button id="qm">Back to map</button></div></div>
+<div id="helpd" class="screen hide"><h2>How to play</h2><p>Walk Incog with the arrow keys (or on-screen buttons). Read the numbers in the world, then answer the short question in the bar at the bottom. Incog will walk or climb in and the physics decides what happens. Quest gates are solid barriers: solve the current physics challenge to open the route. Defeated quest progress is saved at checkpoints; if your health reaches zero, you respawn at the end of the last completed quest. Esc or P pauses.</p><button id="hb">Back</button></div>
+<div id="shopv" class="screen hide"><h2>Shop</h2><div id="shopc"></div><div class="row"><button id="tabC">Characters</button><button id="tabG">Guns</button></div><div id="shoplist"></div><button id="shb">Back</button></div>
+<div id="solv" class="screen hide"><h2>Solutions</h2><div id="sollist"></div><button id="sb">Back</button></div>
+<div id="end" class="screen hide"><h2 id="et"></h2><p id="ep"></p><div class="row"><button id="nx">Next</button><button id="mn">Menu</button></div></div>
+<div id="rot">Rotate your phone to landscape</div>
+<div id="upd" class="hide">New version ready <button id="updBtn">Update</button></div>
+</div>
+<script src="audio.js"></script><script src="levels.js"></script><script src="scenes.js"></script><script src="env.js"></script><script src="meta.js"></script><script src="game.js"></script><script src="pwa.js"></script></body></html>
